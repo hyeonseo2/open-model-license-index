@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T23:39:46.917476+00:00",
+  "generated_at": "2026-12-22T22:03:41.600178+00:00",
   "count": 60,
   "models": [
     {
@@ -35,7 +35,7 @@
       "sources": {
         "model_card": "https://huggingface.co/google/medgemma-2-26B-A4B-it"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "google/medgemma-2-26B-A4B-it",
@@ -70,7 +70,7 @@
       "sources": {
         "model_card": "https://huggingface.co/google/medgemma-2-26B-A4B-it"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "google/gemma-4-E4B-it",
@@ -105,7 +105,7 @@
       "sources": {
         "model_card": "https://huggingface.co/google/gemma-4-E4B-it"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "google/gemma-2b-it",
@@ -135,7 +135,7 @@
       "sources": {
         "model_card": "https://huggingface.co/google/gemma-2b-it"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "google/timesfm-3.0-pytorch",
@@ -176,7 +176,37 @@
       "sources": {
         "model_card": "https://huggingface.co/google/timesfm-3.0-pytorch"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
+    },
+    {
+      "id": "google/embeddinggemma-2",
+      "url": "https://huggingface.co/google/embeddinggemma-2",
+      "author": null,
+      "tracked_org": "google",
+      "likes": 0,
+      "sha": "",
+      "license": {
+        "raw": "apache-2.0",
+        "id": "apache-2.0",
+        "key": "apache-2.0",
+        "name": null,
+        "display_url": null,
+        "metadata_source": "model_card_metadata",
+        "license_link": null,
+        "license_file": null,
+        "license_file_url": null,
+        "evidence": [
+          {
+            "kind": "model_card",
+            "label": "model card",
+            "url": "https://huggingface.co/google/embeddinggemma-2"
+          }
+        ]
+      },
+      "sources": {
+        "model_card": "https://huggingface.co/google/embeddinggemma-2"
+      },
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "google/diffusiongemma-26B-A4B-it",
@@ -211,7 +241,7 @@
       "sources": {
         "model_card": "https://huggingface.co/google/diffusiongemma-26B-A4B-it"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "google/gemma-4-31B-it-qat-q4_0-unquantized",
@@ -246,7 +276,7 @@
       "sources": {
         "model_card": "https://huggingface.co/google/gemma-4-31B-it-qat-q4_0-unquantized"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "google/translategemma-4b-it",
@@ -276,7 +306,7 @@
       "sources": {
         "model_card": "https://huggingface.co/google/translategemma-4b-it"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "google/gemma-2-2b-jpn-it-flax",
@@ -306,37 +336,7 @@
       "sources": {
         "model_card": "https://huggingface.co/google/gemma-2-2b-jpn-it-flax"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
-    },
-    {
-      "id": "google/embeddinggemma-2",
-      "url": "https://huggingface.co/google/embeddinggemma-2",
-      "author": null,
-      "tracked_org": "google",
-      "likes": 0,
-      "sha": "",
-      "license": {
-        "raw": "apache-2.0",
-        "id": "apache-2.0",
-        "key": "apache-2.0",
-        "name": null,
-        "display_url": null,
-        "metadata_source": "model_card_metadata",
-        "license_link": null,
-        "license_file": null,
-        "license_file_url": null,
-        "evidence": [
-          {
-            "kind": "model_card",
-            "label": "model card",
-            "url": "https://huggingface.co/google/embeddinggemma-2"
-          }
-        ]
-      },
-      "sources": {
-        "model_card": "https://huggingface.co/google/embeddinggemma-2"
-      },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "meta-llama/Meta-Llama-3-8B-Instruct",
@@ -372,7 +372,7 @@
       "sources": {
         "model_card": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "meta-llama/Llama-3.1-70B-Instruct",
@@ -408,7 +408,7 @@
       "sources": {
         "model_card": "https://huggingface.co/meta-llama/Llama-3.1-70B-Instruct"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
@@ -444,7 +444,7 @@
       "sources": {
         "model_card": "https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "meta-llama/Llama-3.3-70B-Instruct",
@@ -480,7 +480,7 @@
       "sources": {
         "model_card": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "meta-llama/Llama-3.2-90B-Vision-Instruct",
@@ -516,7 +516,7 @@
       "sources": {
         "model_card": "https://huggingface.co/meta-llama/Llama-3.2-90B-Vision-Instruct"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "meta-llama/Llama-3.2-1B",
@@ -552,7 +552,7 @@
       "sources": {
         "model_card": "https://huggingface.co/meta-llama/Llama-3.2-1B"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "meta-llama/Llama-2-13b-chat",
@@ -588,7 +588,7 @@
       "sources": {
         "model_card": "https://huggingface.co/meta-llama/Llama-2-13b-chat"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "meta-llama/Llama-3.3-70B-Instruct",
@@ -624,7 +624,7 @@
       "sources": {
         "model_card": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "meta-llama/Llama-3.2-1B",
@@ -660,7 +660,7 @@
       "sources": {
         "model_card": "https://huggingface.co/meta-llama/Llama-3.2-1B"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "meta-llama/Llama-3.1-70B-Instruct",
@@ -696,7 +696,7 @@
       "sources": {
         "model_card": "https://huggingface.co/meta-llama/Llama-3.1-70B-Instruct"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -737,7 +737,7 @@
       "sources": {
         "model_card": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "mistralai/Mistral-Large-4-1T-A52B",
@@ -773,7 +773,7 @@
       "sources": {
         "model_card": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "mistralai/Mistral-Multimodal-Embed-1B",
@@ -809,7 +809,7 @@
       "sources": {
         "model_card": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "mistralai/Shieldstral-1.0-3B",
@@ -839,7 +839,7 @@
       "sources": {
         "model_card": "https://huggingface.co/mistralai/Shieldstral-1.0-3B"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "mistralai/Timestral-28M",
@@ -875,7 +875,37 @@
       "sources": {
         "model_card": "https://huggingface.co/mistralai/Timestral-28M"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
+    },
+    {
+      "id": "mistralai/Voxtral-Mini-4B-Realtime-2602",
+      "url": "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602",
+      "author": null,
+      "tracked_org": "mistralai",
+      "likes": 0,
+      "sha": "",
+      "license": {
+        "raw": "apache-2.0",
+        "id": "apache-2.0",
+        "key": "apache-2.0",
+        "name": null,
+        "display_url": null,
+        "metadata_source": "model_card_metadata",
+        "license_link": null,
+        "license_file": null,
+        "license_file_url": null,
+        "evidence": [
+          {
+            "kind": "model_card",
+            "label": "model card",
+            "url": "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
+          }
+        ]
+      },
+      "sources": {
+        "model_card": "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
+      },
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "mistralai/Mistral-Small-4-119B-2603-eagle",
@@ -905,7 +935,7 @@
       "sources": {
         "model_card": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603-eagle"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "mistralai/NeuralDEM",
@@ -935,7 +965,7 @@
       "sources": {
         "model_card": "https://huggingface.co/mistralai/NeuralDEM"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "mistralai/Leanstral-1.5-119B-A6B",
@@ -965,7 +995,7 @@
       "sources": {
         "model_card": "https://huggingface.co/mistralai/Leanstral-1.5-119B-A6B"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "mistralai/Voxtral-Mini-4B-Realtime-Arabic",
@@ -995,43 +1025,7 @@
       "sources": {
         "model_card": "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-Arabic"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
-    },
-    {
-      "id": "mistralai/Mistral-Medium-3.5-128B",
-      "url": "https://huggingface.co/mistralai/Mistral-Medium-3.5-128B",
-      "author": null,
-      "tracked_org": "mistralai",
-      "likes": 0,
-      "sha": "",
-      "license": {
-        "raw": "other",
-        "id": "other",
-        "key": "other",
-        "name": null,
-        "display_url": null,
-        "metadata_source": "model_card_metadata",
-        "license_link": null,
-        "license_file": "LICENSE",
-        "license_file_url": "https://huggingface.co/mistralai/Mistral-Medium-3.5-128B/blob/main/LICENSE",
-        "evidence": [
-          {
-            "kind": "model_card",
-            "label": "model card",
-            "url": "https://huggingface.co/mistralai/Mistral-Medium-3.5-128B"
-          },
-          {
-            "kind": "license_file",
-            "label": "LICENSE",
-            "path": "LICENSE",
-            "url": "https://huggingface.co/mistralai/Mistral-Medium-3.5-128B/blob/main/LICENSE"
-          }
-        ]
-      },
-      "sources": {
-        "model_card": "https://huggingface.co/mistralai/Mistral-Medium-3.5-128B"
-      },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "Qwen/Qwen4-35B-A3B-FP8",
@@ -1067,7 +1061,7 @@
       "sources": {
         "model_card": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "Qwen/Qwen3.5-35B-A3B",
@@ -1108,7 +1102,7 @@
       "sources": {
         "model_card": "https://huggingface.co/Qwen/Qwen3.5-35B-A3B"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
@@ -1138,7 +1132,7 @@
       "sources": {
         "model_card": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "Qwen/Qwen2.5-Coder-7B-Instruct",
@@ -1179,7 +1173,7 @@
       "sources": {
         "model_card": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "Qwen/Qwen3-VL-235B-A22B-Instruct-FP8",
@@ -1209,7 +1203,7 @@
       "sources": {
         "model_card": "https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct-FP8"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "Qwen/Qwen2.5-1.5B",
@@ -1250,48 +1244,7 @@
       "sources": {
         "model_card": "https://huggingface.co/Qwen/Qwen2.5-1.5B"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
-    },
-    {
-      "id": "Qwen/Qwen3.8-Flash-Next-FP8",
-      "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next-FP8",
-      "author": null,
-      "tracked_org": "Qwen",
-      "likes": 0,
-      "sha": "",
-      "license": {
-        "raw": "other",
-        "id": "other",
-        "key": "other",
-        "name": "qwen-community-1.0",
-        "display_url": "LICENSE",
-        "metadata_source": "model_card_metadata",
-        "license_link": "LICENSE",
-        "license_file": "LICENSE",
-        "license_file_url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next-FP8/blob/main/LICENSE",
-        "evidence": [
-          {
-            "kind": "model_card",
-            "label": "model card",
-            "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next-FP8"
-          },
-          {
-            "kind": "license_link",
-            "label": "license link",
-            "url": "LICENSE"
-          },
-          {
-            "kind": "license_file",
-            "label": "LICENSE",
-            "path": "LICENSE",
-            "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next-FP8/blob/main/LICENSE"
-          }
-        ]
-      },
-      "sources": {
-        "model_card": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next-FP8"
-      },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "Qwen/Qwen3.8-2.4T-A95B-FP8",
@@ -1332,7 +1285,7 @@
       "sources": {
         "model_card": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B-FP8"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "Qwen/Qwen3-ASR-0.6B-hf",
@@ -1362,11 +1315,11 @@
       "sources": {
         "model_card": "https://huggingface.co/Qwen/Qwen3-ASR-0.6B-hf"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
-      "id": "Qwen/Qwen2.5-Math-72B",
-      "url": "https://huggingface.co/Qwen/Qwen2.5-Math-72B",
+      "id": "Qwen/Qwen3.8-Flash-Next-FP8",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next-FP8",
       "author": null,
       "tracked_org": "Qwen",
       "likes": 0,
@@ -1375,35 +1328,76 @@
         "raw": "other",
         "id": "other",
         "key": "other",
-        "name": "qwen",
-        "display_url": "https://huggingface.co/Qwen/Qwen2.5-Math-72B/blob/main/LICENSE",
+        "name": "qwen-community-1.0",
+        "display_url": "LICENSE",
         "metadata_source": "model_card_metadata",
-        "license_link": "https://huggingface.co/Qwen/Qwen2.5-Math-72B/blob/main/LICENSE",
+        "license_link": "LICENSE",
         "license_file": "LICENSE",
-        "license_file_url": "https://huggingface.co/Qwen/Qwen2.5-Math-72B/blob/main/LICENSE",
+        "license_file_url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next-FP8/blob/main/LICENSE",
         "evidence": [
           {
             "kind": "model_card",
             "label": "model card",
-            "url": "https://huggingface.co/Qwen/Qwen2.5-Math-72B"
+            "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next-FP8"
           },
           {
             "kind": "license_link",
             "label": "license link",
-            "url": "https://huggingface.co/Qwen/Qwen2.5-Math-72B/blob/main/LICENSE"
+            "url": "LICENSE"
           },
           {
             "kind": "license_file",
             "label": "LICENSE",
             "path": "LICENSE",
-            "url": "https://huggingface.co/Qwen/Qwen2.5-Math-72B/blob/main/LICENSE"
+            "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next-FP8/blob/main/LICENSE"
           }
         ]
       },
       "sources": {
-        "model_card": "https://huggingface.co/Qwen/Qwen2.5-Math-72B"
+        "model_card": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next-FP8"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
+    },
+    {
+      "id": "Qwen/Qwen-AgentWorld-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen-AgentWorld-35B-A3B",
+      "author": null,
+      "tracked_org": "Qwen",
+      "likes": 0,
+      "sha": "",
+      "license": {
+        "raw": "apache-2.0",
+        "id": "apache-2.0",
+        "key": "apache-2.0",
+        "name": null,
+        "display_url": "https://huggingface.co/Qwen/Qwen-AgentWorld-35B-A3B/blob/main/LICENSE",
+        "metadata_source": "model_card_metadata",
+        "license_link": "https://huggingface.co/Qwen/Qwen-AgentWorld-35B-A3B/blob/main/LICENSE",
+        "license_file": "LICENSE",
+        "license_file_url": "https://huggingface.co/Qwen/Qwen-AgentWorld-35B-A3B/blob/main/LICENSE",
+        "evidence": [
+          {
+            "kind": "model_card",
+            "label": "model card",
+            "url": "https://huggingface.co/Qwen/Qwen-AgentWorld-35B-A3B"
+          },
+          {
+            "kind": "license_link",
+            "label": "license link",
+            "url": "https://huggingface.co/Qwen/Qwen-AgentWorld-35B-A3B/blob/main/LICENSE"
+          },
+          {
+            "kind": "license_file",
+            "label": "LICENSE",
+            "path": "LICENSE",
+            "url": "https://huggingface.co/Qwen/Qwen-AgentWorld-35B-A3B/blob/main/LICENSE"
+          }
+        ]
+      },
+      "sources": {
+        "model_card": "https://huggingface.co/Qwen/Qwen-AgentWorld-35B-A3B"
+      },
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "microsoft/Sico-GUI-9B",
@@ -1433,7 +1427,7 @@
       "sources": {
         "model_card": "https://huggingface.co/microsoft/Sico-GUI-9B"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "microsoft/CogACT2-RoboDojo",
@@ -1463,7 +1457,7 @@
       "sources": {
         "model_card": "https://huggingface.co/microsoft/CogACT2-RoboDojo"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "microsoft/paza-Phi-4-multimodal-instruct",
@@ -1493,7 +1487,48 @@
       "sources": {
         "model_card": "https://huggingface.co/microsoft/paza-Phi-4-multimodal-instruct"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
+    },
+    {
+      "id": "microsoft/Phi-3.5-vision-instruct",
+      "url": "https://huggingface.co/microsoft/Phi-3.5-vision-instruct",
+      "author": null,
+      "tracked_org": "microsoft",
+      "likes": 0,
+      "sha": "",
+      "license": {
+        "raw": "mit",
+        "id": "mit",
+        "key": "mit",
+        "name": null,
+        "display_url": "https://huggingface.co/microsoft/Phi-3.5-vision-instruct/resolve/main/LICENSE",
+        "metadata_source": "model_card_metadata",
+        "license_link": "https://huggingface.co/microsoft/Phi-3.5-vision-instruct/resolve/main/LICENSE",
+        "license_file": "LICENSE",
+        "license_file_url": "https://huggingface.co/microsoft/Phi-3.5-vision-instruct/blob/main/LICENSE",
+        "evidence": [
+          {
+            "kind": "model_card",
+            "label": "model card",
+            "url": "https://huggingface.co/microsoft/Phi-3.5-vision-instruct"
+          },
+          {
+            "kind": "license_link",
+            "label": "license link",
+            "url": "https://huggingface.co/microsoft/Phi-3.5-vision-instruct/resolve/main/LICENSE"
+          },
+          {
+            "kind": "license_file",
+            "label": "LICENSE",
+            "path": "LICENSE",
+            "url": "https://huggingface.co/microsoft/Phi-3.5-vision-instruct/blob/main/LICENSE"
+          }
+        ]
+      },
+      "sources": {
+        "model_card": "https://huggingface.co/microsoft/Phi-3.5-vision-instruct"
+      },
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "microsoft/moge-3-vitl",
@@ -1523,7 +1558,7 @@
       "sources": {
         "model_card": "https://huggingface.co/microsoft/moge-3-vitl"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "microsoft/Aion-1.0-Instruct-2.3B",
@@ -1564,7 +1599,7 @@
       "sources": {
         "model_card": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "microsoft/Fara1.5-27B",
@@ -1594,7 +1629,7 @@
       "sources": {
         "model_card": "https://huggingface.co/microsoft/Fara1.5-27B"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "microsoft/Fara1.5-9B",
@@ -1624,7 +1659,7 @@
       "sources": {
         "model_card": "https://huggingface.co/microsoft/Fara1.5-9B"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "microsoft/HARC",
@@ -1654,7 +1689,7 @@
       "sources": {
         "model_card": "https://huggingface.co/microsoft/HARC"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "microsoft/Mage-VL-Cowork",
@@ -1690,43 +1725,7 @@
       "sources": {
         "model_card": "https://huggingface.co/microsoft/Mage-VL-Cowork"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
-    },
-    {
-      "id": "microsoft/rho-yam-box",
-      "url": "https://huggingface.co/microsoft/rho-yam-box",
-      "author": null,
-      "tracked_org": "microsoft",
-      "likes": 0,
-      "sha": "",
-      "license": {
-        "raw": "mit",
-        "id": "mit",
-        "key": "mit",
-        "name": null,
-        "display_url": null,
-        "metadata_source": "model_card_metadata",
-        "license_link": null,
-        "license_file": "LICENSE",
-        "license_file_url": "https://huggingface.co/microsoft/rho-yam-box/blob/main/LICENSE",
-        "evidence": [
-          {
-            "kind": "model_card",
-            "label": "model card",
-            "url": "https://huggingface.co/microsoft/rho-yam-box"
-          },
-          {
-            "kind": "license_file",
-            "label": "LICENSE",
-            "path": "LICENSE",
-            "url": "https://huggingface.co/microsoft/rho-yam-box/blob/main/LICENSE"
-          }
-        ]
-      },
-      "sources": {
-        "model_card": "https://huggingface.co/microsoft/rho-yam-box"
-      },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "deepseek-ai/DeepSeek-V4-Flash-DSpark",
@@ -1762,7 +1761,7 @@
       "sources": {
         "model_card": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-DSpark"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "deepseek-ai/dflash_qwen3_4b_block7",
@@ -1792,42 +1791,7 @@
       "sources": {
         "model_card": "https://huggingface.co/deepseek-ai/dflash_qwen3_4b_block7"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
-    },
-    {
-      "id": "deepseek-ai/Janus-Pro-1B",
-      "url": "https://huggingface.co/deepseek-ai/Janus-Pro-1B",
-      "author": null,
-      "tracked_org": "deepseek-ai",
-      "likes": 0,
-      "sha": "",
-      "license": {
-        "raw": "mit",
-        "id": "mit",
-        "key": "mit",
-        "name": "deepseek",
-        "display_url": "LICENSE",
-        "metadata_source": "model_card_metadata",
-        "license_link": "LICENSE",
-        "license_file": null,
-        "license_file_url": null,
-        "evidence": [
-          {
-            "kind": "model_card",
-            "label": "model card",
-            "url": "https://huggingface.co/deepseek-ai/Janus-Pro-1B"
-          },
-          {
-            "kind": "license_link",
-            "label": "license link",
-            "url": "LICENSE"
-          }
-        ]
-      },
-      "sources": {
-        "model_card": "https://huggingface.co/deepseek-ai/Janus-Pro-1B"
-      },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "deepseek-ai/deepseek-coder-6.7b-base",
@@ -1868,7 +1832,7 @@
       "sources": {
         "model_card": "https://huggingface.co/deepseek-ai/deepseek-coder-6.7b-base"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "deepseek-ai/DeepSeek-OCR-2",
@@ -1904,7 +1868,7 @@
       "sources": {
         "model_card": "https://huggingface.co/deepseek-ai/DeepSeek-OCR-2"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "deepseek-ai/DeepSeek-V3.2-Speciale",
@@ -1940,7 +1904,7 @@
       "sources": {
         "model_card": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Speciale"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "deepseek-ai/DeepSeek-V3.1-Terminus",
@@ -1976,7 +1940,7 @@
       "sources": {
         "model_card": "https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "deepseek-ai/DeepSeek-R1-Zero",
@@ -2012,7 +1976,7 @@
       "sources": {
         "model_card": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Zero"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "deepseek-ai/DeepSeek-V3-0324",
@@ -2048,7 +2012,7 @@
       "sources": {
         "model_card": "https://huggingface.co/deepseek-ai/DeepSeek-V3-0324"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     },
     {
       "id": "deepseek-ai/deepseek-vl2",
@@ -2083,7 +2047,42 @@
       "sources": {
         "model_card": "https://huggingface.co/deepseek-ai/deepseek-vl2"
       },
-      "last_checked_at": "2026-12-21T23:35:06.874054+00:00"
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
+    },
+    {
+      "id": "deepseek-ai/Janus-Pro-1B",
+      "url": "https://huggingface.co/deepseek-ai/Janus-Pro-1B",
+      "author": null,
+      "tracked_org": "deepseek-ai",
+      "likes": 0,
+      "sha": "",
+      "license": {
+        "raw": "mit",
+        "id": "mit",
+        "key": "mit",
+        "name": "deepseek",
+        "display_url": "LICENSE",
+        "metadata_source": "model_card_metadata",
+        "license_link": "LICENSE",
+        "license_file": null,
+        "license_file_url": null,
+        "evidence": [
+          {
+            "kind": "model_card",
+            "label": "model card",
+            "url": "https://huggingface.co/deepseek-ai/Janus-Pro-1B"
+          },
+          {
+            "kind": "license_link",
+            "label": "license link",
+            "url": "LICENSE"
+          }
+        ]
+      },
+      "sources": {
+        "model_card": "https://huggingface.co/deepseek-ai/Janus-Pro-1B"
+      },
+      "last_checked_at": "2026-12-22T21:59:00.828568+00:00"
     }
   ]
 }
